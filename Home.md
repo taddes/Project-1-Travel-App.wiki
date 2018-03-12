@@ -68,4 +68,5 @@ Example = https://www.google.com/maps/embed/v1/place?key=YOUR_API_KEY
 QPX/Google Fly
 API = AIzaSyABcRXvnEe7i7jhMRMDJnlADv3ARCch9do
 https://www.googleapis.com/qpxExpress/v1/trips/search?key=your_API_key_here
-/search = where you want to go
+
+/search = where you want to go; Returns a list of flights.
