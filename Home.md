@@ -53,3 +53,17 @@ q=[desired city]
 appid=[APIkey]
 
 --------------------------------------------
+Google Maps
+API = AIzaSyDqX1VGaQvp5vQLnVevNjdrNp_sgkZHIvo
+https://www.google.com/maps/embed/v1/MODE?key=YOUR_API_KEY&parameters
+MODE = is one of place, directions, search, view, or streetview  // place is likely what we will use 
+parameters include optional parameters, as well as mode-specific parameters.
+Example = https://www.google.com/maps/embed/v1/place?key=YOUR_API_KEY
+  &q=Eiffel+Tower,Paris+France
+  &attribution_source=Google+Maps+Embed+API
+  &q=record+stores+in+Seattle
+  q specifies the search term. It can include a geographic restriction, such as in+Seattle or near+98033.
+QPX/Google Fly
+API = AIzaSyABcRXvnEe7i7jhMRMDJnlADv3ARCch9do
+https://www.googleapis.com/qpxExpress/v1/trips/search?key=your_API_key_here
+/search = where you want to go
