@@ -70,3 +70,17 @@ API = AIzaSyABcRXvnEe7i7jhMRMDJnlADv3ARCch9do
 https://www.googleapis.com/qpxExpress/v1/trips/search?key=your_API_key_here
 
 /search = where you want to go; Returns a list of flights.
+
+--------------------------------------------
+
+Wikipedia API
+Doesnt need a key or anything?
+Only really useful for images which can be accessed thru:
+
+https://en.wikipedia.org/w/api.php?action=query&titles=Frog&prop=images&format=json&formatversion=2
+where titles=[your desired search term]
+
+Link to wiki with a search term:
+https://en.wikipedia.org/wiki/[your desired search term here]
+
+--------------------------------------------
