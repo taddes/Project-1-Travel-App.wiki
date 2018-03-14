@@ -1,6 +1,9 @@
 Welcome to the Project-1-Travel-App wiki!
 
 API Data:
+Yelp API
+
+
 
 Hotwire API
 
