@@ -2,6 +2,16 @@ Welcome to the Project-1-Travel-App wiki!
 
 API Data:
 
+Hotwire API
+
+Hotwire Public API – Deals and Shopping APIs
+Key: gt5guzfht53r3jyfzrf6najp
+Application: My Travels Key: gt5guzfht53r3jyfzrf6najp Status: active Registered: 4 seconds ago
+Key Rate Limits
+2	Calls per second
+5,000	Calls per day
+
+
 TuGo Travel API (Travel advisories, other info):
 
 Travel Advisory API
